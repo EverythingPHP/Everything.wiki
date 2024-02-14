@@ -1,6 +1,21 @@
 # About
 Everything's Dependency manager, or "DEPS" (from now on) is a simple package manager that uses public repositories to load and install almost any package or library that was made for PHP.
 
+# Dependencies
+You need to have SQLite3 Library installed and loaded in PHP.
+
+# Sample usage:
+```
+Syntax: php deps.php [action] (argument)
+
+php deps.php list
+php deps.php update
+php deps.php list 15
+php deps.php install PACKAGE
+php deps.php remove PACKAGE
+```
+To get that list, type php deps.php.
+
 # How is it working?
 1) It updates the local INDEX.db file
 2) After that, any package operations like install, list, etc. are made using this INDEX.db file.
