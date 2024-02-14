@@ -14,7 +14,7 @@ php deps.php list 15
 php deps.php install PACKAGE
 php deps.php remove PACKAGE
 ```
-To get that list, type php deps.php.
+To get that list, type `php deps.php`.
 
 # How is it working?
 1) It updates the local INDEX.db file
