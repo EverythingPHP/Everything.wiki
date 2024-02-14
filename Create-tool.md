@@ -6,6 +6,7 @@ Create tool allows you to fastly create Everything websites.
 
 # Custom pages, except the index don't work?
 SET UP THE REWRITE TO INDEX.PHP, AND DOUBLE-CHECK SUBFOLDER VARIABLE IN THE CONFIG.
+
 AFTER THAT CREATE AN ISSUE, THANKS!
 
 # Dependencies
