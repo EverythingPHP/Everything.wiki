@@ -1,6 +1,9 @@
 # About
 Create tool allows you to fastly create Everything websites.
 
+# Usage
+`php create.php` in the website folder.
+
 # Dependencies
 None, except for the main functions file.
 
