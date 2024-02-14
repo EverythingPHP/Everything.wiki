@@ -4,6 +4,10 @@ Create tool allows you to fastly create Everything websites.
 # Usage
 `php create.php` in the website folder.
 
+# Custom pages, except the index don't work?
+SET UP THE REWRITE TO INDEX.PHP, AND DOUBLE-CHECK SUBFOLDER VARIABLE IN THE CONFIG.
+AFTER THAT CREATE AN ISSUE, THANKS!
+
 # Dependencies
 None, except for the main functions file.
 
